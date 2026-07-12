@@ -47,12 +47,6 @@ signatureSystem/
 │       ├── sign-permit.js              # ethers.js signTypedData for PermitToken
 │       └── sign-forward-request.js     # ethers.js signTypedData for MetaTxRelayer
 │
-├── project4_5day_plan.html         # blueprint + architecture diagram
-├── day1_eip191_eip712_foundations.html
-├── day2_permit_token.html
-├── day3_meta_tx_relayer.html
-├── day4_replay_attack.html
-└── day5_ethersjs_integration.html
 ```
 
 ---
