@@ -1,0 +1,12 @@
+{
+  "name": "signature-system-offchain",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "sign:permit": "node sign-permit.js",
+    "sign:forward-request": "node sign-forward-request.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}
